@@ -1,0 +1,7 @@
+{
+  "name": "UNESP Acesso Facial",
+  "description": "Sistema de captura de fotos biométricas para cadastro em catracas eletrônicas da Unesp.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
